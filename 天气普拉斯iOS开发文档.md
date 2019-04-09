@@ -16,7 +16,6 @@
 
 ```
 $ git clone https://github.com/heweather/OpenWeatherPlus-iOS.git
-
 ```
 
 2.安装 pods
@@ -24,7 +23,6 @@ $ git clone https://github.com/heweather/OpenWeatherPlus-iOS.git
 ```
 $ cd HeFengWeather
 $ pod install
-
 ```
 
 3.用xcode打开HeFengWeather.xcworkspace。
@@ -73,8 +71,8 @@ $ pod install
 
 ### 更换APP LOGO
 
-1.更换Assets.xcassets中homeImage文件夹下hefeng_about图片
+更换Assets.xcassets中homeImage文件夹下hefeng_about图片
 
 ### 更换APP ICON
 
-1.更换Assets.xcassets中AppIcon
+更换Assets.xcassets中AppIcon
